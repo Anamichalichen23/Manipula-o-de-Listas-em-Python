@@ -1,0 +1,58 @@
+lista = [10, 20, 30, 40, 50]
+
+soma = sum(lista)
+
+print("Lista:", lista)
+print("Soma dos valores:", soma)
+
+lista = [10, 20, 30, 40, 50]
+
+maior = max(lista)
+menor = min(lista)
+
+print("Maior número:", maior)
+print("Menor número:", menor)
+
+lista = [10, 20, 30, 20, 40, 20]
+
+numero = int(input("Digite um número: "))
+
+quantidade = lista.count(numero)
+
+print("O número aparece", quantidade, "vezes")
+
+lista = [10, 20, 30, 40, 50]
+
+numero = int(input("Digite um número para remover: "))
+
+if numero in lista:
+    lista.remove(numero)
+    print("Lista atualizada:", lista)
+else:
+    print("Número não encontrado na lista")
+
+    lista = [50, 20, 40, 10, 30]
+
+lista.sort()
+
+print("Lista em ordem crescente:", lista)
+
+lista = []
+
+for i in range(10):
+    numero = int(input("Digite um número: "))
+    lista.append(numero)
+
+pares = []
+
+for num in lista:
+    if num % 2 == 0:
+        pares.append(num)
+
+print("Números pares:", pares)
+
+lista = [10, 20, 30, 40, 50]
+
+media = sum(lista) / len(lista)
+
+print("Média:", media)
